@@ -111,3 +111,27 @@ java Problem.java
 ## 4. 내 말로 정리
 - `10 / 4`와 `10 / 4.0`이 다른 이유:
 - 단락 평가가 쓸모 있는 상황:
+
+## 5. 추가 연습 (복습용) — `Problem2.java`
+
+같은 문법을 다른 문제로 한 번 더. 정답은 `answer/Answer2.java`.
+
+```powershell
+java "-Dstdout.encoding=UTF-8" Problem2.java
+```
+
+| 문제 | 연습할 문법 |
+|---|---|
+| 1. `sumOfMultiples(n, k)` k의 배수 합 | for문 (덜 일하는 방법 도전) |
+| 2. `ticketPrice(age)` 나이별 입장료 | if-else, 경계값 |
+| 3. `season(month)` 계절 | switch `case 3, 4, 5 ->` |
+| 4. `digitSum(n)` 자릿수 합 | while, `% 10`, `/ 10` |
+| 5. `reverseNumber(n)` 숫자 뒤집기 | while |
+| 6. `isPrime(n)` 소수 판별 | for + 중간에 return |
+
+<details><summary>💡 힌트</summary>
+
+- 4번: `n % 10`은 마지막 자리, `n / 10`은 마지막 자리 지우기. `countDigits`와 달리 0을 따로 처리할 필요가 있을까?
+- 5번: 결과에 10을 곱해서 한 칸 밀고, 그 자리에 원본의 마지막 자리를 붙인다.
+- 6번: 2부터 나눠 보다가 나누어떨어지면 바로 `false`. 어디까지 나눠 보면 충분할까? (√n)
+</details>
